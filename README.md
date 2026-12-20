@@ -4,6 +4,7 @@
 
 ### Dead by Daylight / Discord Activity Developer
 
+[![Discord](https://img.shields.io/badge/Discord-Las%20PC%20(t039732)-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=toujikawabata&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
 
 ---
@@ -11,7 +12,8 @@
 ## 🔥 About Me
 
 - 🎮 **Dead by Daylight** プレイヤー
-- 💬 Discord Rich Presence / Activity 開発
+- 💬 Discord: **Las PC** (`t039732`)
+- 🎧 Discord Rich Presence / Activity 開発
 - 🛠️ Node.js / JavaScript / HTML / CSS
 - 🌙 ロビー待機中…
 
